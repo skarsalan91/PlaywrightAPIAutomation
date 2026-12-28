@@ -1,0 +1,23 @@
+{
+  "name": "playwrightapiautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skarsalan91/PlaywrightAPIAutomation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/skarsalan91/PlaywrightAPIAutomation/issues"
+  },
+  "homepage": "https://github.com/skarsalan91/PlaywrightAPIAutomation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
